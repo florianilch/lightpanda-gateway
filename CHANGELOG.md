@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.4] - 2026-12-22
+
+Raises minimum Go version to 1.27.5 to address several security advisories in the Go standard library.
+
 ## [0.4.3] - 2026-11-13
 
 This release addresses multiple security advisories from the Go standard-library
@@ -62,3 +66,4 @@ In addition to one-off scripts, the gateway now supports streaming CDP commands 
 [0.4.1]: https://github.com/florianilch/lightpanda-gateway/compare/v0.4.0...v0.4.1
 [0.4.2]: https://github.com/florianilch/lightpanda-gateway/compare/v0.4.1...v0.4.2
 [0.4.3]: https://github.com/florianilch/lightpanda-gateway/compare/v0.4.2...v0.4.3
+[0.4.4]: https://github.com/florianilch/lightpanda-gateway/compare/v0.4.3...v0.4.4
