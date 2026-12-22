@@ -1,6 +1,6 @@
 module github.com/florianilch/lightpanda-gateway
 
-go 1.27.4
+go 1.27.5
 
 tool golang.org/x/vuln/cmd/govulncheck
 
